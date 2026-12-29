@@ -13,7 +13,8 @@ Core C program structure, standard input/output (`printf`, `scanf`), primitive d
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through foundational C exercises.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

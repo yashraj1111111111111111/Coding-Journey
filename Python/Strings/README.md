@@ -13,7 +13,8 @@ Text representation and manipulation using indexing, slicing, immutability, stri
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through Python string exercises.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 

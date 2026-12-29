@@ -13,7 +13,8 @@ Core JavaScript fundamentals including `let`/`const`, primitive types, type coer
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through foundational JavaScript exercises.*
+- Starter coding file: [practice.js](./practice.js)
+- Write your practice code directly inside `practice.js` or add new problem files to this folder.
 
 ---
 

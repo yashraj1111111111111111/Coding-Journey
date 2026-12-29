@@ -13,7 +13,8 @@ Iterative execution using `for`, `while`, and `do-while` loops, nested loops, an
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through C loop exercises.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

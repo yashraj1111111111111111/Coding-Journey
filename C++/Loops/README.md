@@ -13,7 +13,8 @@ Repetition and iteration in C++ using `for`, `while`, `do-while`, range-based `f
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through C++ loop exercises.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

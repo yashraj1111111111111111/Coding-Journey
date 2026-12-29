@@ -13,7 +13,8 @@ Declaring, initializing, iterating (classic `for` and enhanced `for-each`), and 
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through Java array exercises.*
+- Starter coding file: [Practice.java](./Practice.java)
+- Write your practice code directly inside `Practice.java` or add new problem files to this folder.
 
 ---
 

@@ -13,7 +13,8 @@ Hash-based built-in collections: creating, querying, updating, and iterating ove
 
 ## Future Practice
 
-*Practice solutions will be added here as I practice dictionaries and sets in Python.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 

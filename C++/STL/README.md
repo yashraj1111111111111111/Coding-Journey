@@ -13,7 +13,8 @@ Using the C++ Standard Template Library: sequence and associative containers (`v
 
 ## Future Practice
 
-*Practice solutions will be added here as I practice the C++ Standard Template Library.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

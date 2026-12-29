@@ -13,7 +13,8 @@ Control-flow branching in C using `if`, `else if`, `else`, nested conditions, te
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through conditional logic problems in C.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

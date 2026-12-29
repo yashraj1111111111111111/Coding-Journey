@@ -13,7 +13,8 @@ Object-oriented programming in Java: classes, objects, constructors, access modi
 
 ## Future Practice
 
-*Practice solutions will be added here as I practice object-oriented programming in Java.*
+- Starter coding file: [Practice.java](./Practice.java)
+- Write your practice code directly inside `Practice.java` or add new problem files to this folder.
 
 ---
 

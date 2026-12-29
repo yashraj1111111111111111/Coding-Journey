@@ -13,7 +13,8 @@ Function declarations, function expressions, arrow functions, default and rest p
 
 ## Future Practice
 
-*Practice solutions will be added here as I practice writing functions in JavaScript.*
+- Starter coding file: [practice.js](./practice.js)
+- Write your practice code directly inside `practice.js` or add new problem files to this folder.
 
 ---
 

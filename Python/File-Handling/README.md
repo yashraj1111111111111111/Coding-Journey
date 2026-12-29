@@ -13,7 +13,8 @@ Reading from, writing to, and appending files using `open()`, context managers (
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through file I/O exercises in Python.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 

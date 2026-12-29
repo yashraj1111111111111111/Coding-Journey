@@ -13,7 +13,8 @@ Core Java fundamentals including program structure (`main`), primitive and refer
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through foundational Java exercises.*
+- Starter coding file: [Practice.java](./Practice.java)
+- Write your practice code directly inside `Practice.java` or add new problem files to this folder.
 
 ---
 

@@ -13,7 +13,8 @@ Mixed JavaScript exercises combining core syntax, control flow, functions, strin
 
 ## Future Practice
 
-*Practice solutions will be added here as I solve combined JavaScript problems.*
+- Starter coding file: [practice.js](./practice.js)
+- Write your practice code directly inside `practice.js` or add new problem files to this folder.
 
 ---
 

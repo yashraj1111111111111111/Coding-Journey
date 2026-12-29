@@ -13,7 +13,8 @@ Combined Java exercises that draw on language basics, object-oriented design, ar
 
 ## Future Practice
 
-*Practice solutions will be added here as I solve combined Java problems.*
+- Starter coding file: [Practice.java](./Practice.java)
+- Write your practice code directly inside `Practice.java` or add new problem files to this folder.
 
 ---
 

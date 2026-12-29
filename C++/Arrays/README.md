@@ -13,7 +13,8 @@ Working with built-in 1D and 2D arrays (and `std::array`), traversal, indexing, 
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through C++ array exercises.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

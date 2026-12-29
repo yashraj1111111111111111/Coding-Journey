@@ -13,7 +13,8 @@ Introductory C++ syntax including `cin`/`cout` streams, namespaces, fundamental 
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through foundational C++ exercises.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

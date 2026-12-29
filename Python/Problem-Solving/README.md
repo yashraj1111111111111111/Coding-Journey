@@ -13,7 +13,8 @@ Mixed programming problems that combine multiple Python concepts—such as contr
 
 ## Future Practice
 
-*Practice solutions will be added here as I solve combined Python problems.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 

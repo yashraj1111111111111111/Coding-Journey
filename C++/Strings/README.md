@@ -13,7 +13,8 @@ Working with `std::string`, `getline`, indexing, substrings, concatenation, comp
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through C++ string exercises.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

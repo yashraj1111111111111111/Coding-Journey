@@ -13,7 +13,8 @@ Null-terminated character arrays (`char[]`), safe input/output handling, manual 
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through C string exercises.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

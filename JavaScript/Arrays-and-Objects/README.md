@@ -13,7 +13,8 @@ Working with JavaScript arrays and plain objects: iteration, mutation vs. immuta
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through array and object exercises in JavaScript.*
+- Starter coding file: [practice.js](./practice.js)
+- Write your practice code directly inside `practice.js` or add new problem files to this folder.
 
 ---
 

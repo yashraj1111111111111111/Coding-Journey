@@ -13,7 +13,8 @@ Modular C++ programming with function declarations and definitions, pass-by-valu
 
 ## Future Practice
 
-*Practice solutions will be added here as I practice writing functions in C++.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

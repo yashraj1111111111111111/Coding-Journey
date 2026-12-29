@@ -13,7 +13,8 @@ Combined C exercises that integrate control flow, functions, arrays, strings, an
 
 ## Future Practice
 
-*Practice solutions will be added here as I solve combined C programming problems.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

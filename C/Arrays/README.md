@@ -13,7 +13,8 @@ Declaring, initializing, passing to functions, and manipulating contiguous 1D an
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through C array exercises.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

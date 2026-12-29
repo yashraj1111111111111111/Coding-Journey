@@ -13,7 +13,8 @@ Repetition and iteration using `for` and `while` loops, `range()`, nested loops,
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through Python loop exercises.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 

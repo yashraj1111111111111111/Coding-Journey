@@ -13,7 +13,8 @@ String immutability, common `String` methods, character-level checks, text compa
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through Java string exercises.*
+- Starter coding file: [Practice.java](./Practice.java)
+- Write your practice code directly inside `Practice.java` or add new problem files to this folder.
 
 ---
 

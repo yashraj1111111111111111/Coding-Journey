@@ -13,7 +13,8 @@ Integrated C++ exercises combining core syntax, control flow, functions, arrays,
 
 ## Future Practice
 
-*Practice solutions will be added here as I solve combined C++ problems.*
+- Starter coding file: [practice.cpp](./practice.cpp)
+- Write your practice code directly inside `practice.cpp` or add new problem files to this folder.
 
 ---
 

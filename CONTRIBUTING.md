@@ -19,6 +19,7 @@ problem-name.js
 ## Organizing Solutions
 
 - Place every file inside the matching **language** and **topic** folder.
+- Each topic folder includes a blank starter file (`practice.py`, `practice.c`, `practice.cpp`, `Practice.java`, or `practice.js`) so you have a ready-to-edit space for coding—write directly in it, or copy/create new files named per problem.
 - If an exercise combines several concepts and does not fit neatly into one topic, place it in that language's `Problem-Solving/` directory.
 - Keep reference links and study notes inside [Resources/](./Resources/README.md).
 - Avoid uploading duplicate solutions for the same problem unless exploring a meaningfully different approach (in which case, distinguish it clearly in the filename).

@@ -13,7 +13,8 @@ Decision-making and control flow using `if`, `elif`, `else`, nested conditionals
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through conditional logic exercises in Python.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 

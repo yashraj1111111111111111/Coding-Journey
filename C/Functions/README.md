@@ -13,7 +13,8 @@ Structured decomposition with function prototypes, definitions, parameters, retu
 
 ## Future Practice
 
-*Practice solutions will be added here as I practice writing functions in C.*
+- Starter coding file: [practice.c](./practice.c)
+- Write your practice code directly inside `practice.c` or add new problem files to this folder.
 
 ---
 

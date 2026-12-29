@@ -13,7 +13,8 @@ Working with Python lists: creation, indexing, slicing, mutating elements, list 
 
 ## Future Practice
 
-*Practice solutions will be added here as I work through list manipulation problems in Python.*
+- Starter coding file: [practice.py](./practice.py)
+- Write your practice code directly inside `practice.py` or add new problem files to this folder.
 
 ---
 
